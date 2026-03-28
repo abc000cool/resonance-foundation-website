@@ -19,21 +19,8 @@ export const metadata: Metadata = {
   title: 'The Resonance Foundation | Support Music Education Today',
   description: 'The Resonance Foundation is a non-profit organization dedicated to empowering young musicians by providing access to music education. Empowering Minds, Inspiring Change.',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/favicon.jpg',
+    apple: '/favicon.jpg',
   },
 }
 
